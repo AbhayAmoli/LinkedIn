@@ -1,0 +1,15 @@
+# Spring Boot Build Notes
+
+Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testing, persistence, and production trade-offs.
+
+- [Abhay Amoli on LinkedIn](https://www.linkedin.com/in/abhay-amoli/)
+- [Spring practice repository](https://github.com/AbhayAmoli/Spring)
+
+## Daily tracker
+
+| Day | Topic | Exercise | LinkedIn |
+| --- | --- | --- | --- |
+| 1 · Dec 10, 2026 | Spring Boot basics | Compare application startup with and without the Spring Web starter. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7536848479260721152/) |
+| 2 · Dec 11, 2026 | Spring MVC request flow | Rename `/hello` to `/greeting` and test both routes. | Scheduled for 7:30 a.m. IST |
+
+The series follows a weekday cadence. Each entry can link to its published post and any related practice commit.
