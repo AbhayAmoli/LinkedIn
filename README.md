@@ -10,6 +10,6 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | Day | Topic | Exercise | LinkedIn |
 | --- | --- | --- | --- |
 | 1 · Dec 10, 2026 | Spring Boot basics | Compare application startup with and without the Spring Web starter. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7536848479260721152/) |
-| 2 · Dec 11, 2026 | Spring MVC request flow | Rename `/hello` to `/greeting` and test both routes. | Scheduled for 7:30 a.m. IST |
+| 2 · Dec 11, 2026 | Spring MVC request flow | Rename `/hello` to `/greeting` and test both routes. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7536973036919496706/) |
 
 The series follows a weekday cadence. Each entry can link to its published post and any related practice commit.
