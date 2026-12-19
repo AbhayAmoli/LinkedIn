@@ -14,5 +14,10 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | 3 · Dec 12, 2026 | Three-layer Spring Boot REST API | Send a valid task title and a blank title. Check which request reaches the service and repository. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7537563497963077632/) |
 | 4 · Dec 13, 2026 | PostgreSQL and JPA transactions | Force the history insert to fail and check whether the task rolls back. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7537888481159720961/) |
 | 5 · Dec 14, 2026 | Spring Security and task ownership | Compare the same PATCH as an anonymous caller, a non-owner, and the owner. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7538243279688089600/) |
+| 6 · Dec 19, 2026 | Testing the Task API | Compare unit, MockMvc, and PostgreSQL integration tests. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540067912435515392/) |
+| 7 · Dec 19, 2026 | Kafka events | Restart a consumer and inspect offsets. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068001996533760/) |
+| 8 · Dec 19, 2026 | Kafka reliability and the outbox | Verify deduplication and dead-letter handling. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068084976459776/) |
+| 9 · Dec 19, 2026 | Redis cache-aside | Verify eviction after a task update. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068191235125248/) |
+| 10 · Dec 19, 2026 | Docker Compose and observability | Compare metrics, request logs, and health. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068241617104896/) |
 
 The series follows a daily cadence. Each entry can link to its published post and any related practice commit.
