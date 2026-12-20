@@ -19,5 +19,6 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | 8 · Dec 19, 2026 | Kafka reliability and the outbox | Verify deduplication and dead-letter handling. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068084976459776/) |
 | 9 · Dec 19, 2026 | Redis cache-aside | Verify eviction after a task update. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068191235125248/) |
 | 10 · Dec 19, 2026 | Docker Compose and observability | Compare metrics, request logs, and health. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540068241617104896/) |
+| 11 · Dec 20, 2026 | Optimistic locking in JPA | Load one task in two transactions and check which edit survives. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540436137128148992/) |
 
 The series follows a daily cadence. Each entry can link to its published post and any related practice commit.
