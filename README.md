@@ -23,5 +23,6 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | 12 · Dec 21, 2026 | JPA N+1 queries and DTO projections | Seed 20 tasks in distinct projects and compare SQL query counts before and after the projection. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7540816073500295170/) |
 | 13 · Dec 22, 2026 | Idempotent task creation | Submit identical concurrent requests and verify both return one task ID. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7541155584398544896/) |
 | 14 · Dec 23, 2026 | Retrying PostgreSQL transactions | Run two updates with one sprint slot left and verify exactly one task moves. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7541514278407876608/) |
+| 15 · Dec 24, 2026 | Cursor pagination in Spring Data JPA | Insert a newer task between page requests and compare returned IDs with offset and cursor pagination. | [Published post and learner notes](https://www.linkedin.com/posts/abhay-amoli_java-springboot-springdatajpa-ugcPost-7541861522273325056-lnkY/) |
 
 The series follows a daily cadence. Each entry can link to its published post and any related practice commit.
