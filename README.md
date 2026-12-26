@@ -24,5 +24,6 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | 13 · Dec 22, 2026 | Idempotent task creation | Submit identical concurrent requests and verify both return one task ID. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7541155584398544896/) |
 | 14 · Dec 23, 2026 | Retrying PostgreSQL transactions | Run two updates with one sprint slot left and verify exactly one task moves. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7541514278407876608/) |
 | 15 · Dec 24, 2026 | Cursor pagination in Spring Data JPA | Insert a newer task between page requests and compare returned IDs with offset and cursor pagination. | [Published post and learner notes](https://www.linkedin.com/posts/abhay-amoli_java-springboot-springdatajpa-ugcPost-7541861522273325056-lnkY/) |
+| 16 · Dec 26, 2026 | PostgreSQL composite indexes and query plans | Compare the execution plan, sort step, and buffer reads before and after adding a composite index to the task feed. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7542652065928458240/) |
 
 The series follows a daily cadence. Each entry can link to its published post and any related practice commit.
