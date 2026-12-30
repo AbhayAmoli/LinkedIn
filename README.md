@@ -28,5 +28,6 @@ Abhay Amoli’s Spring Boot learning log, from the first Java endpoint to testin
 | 17 · Dec 27, 2026 | Staged schema migrations with Flyway | Run two app versions against one database, backfill due dates, then verify the NOT NULL constraint. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7543013632453001216/) |
 | 18 · Dec 29, 2026 | Kubernetes liveness and readiness | Delay readiness during a local rollout and log which Task API version answers GET /tasks. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7543693050728955904/) |
 | 19 · Dec 29, 2026 | Graceful shutdown in Spring Boot | Start a slow GET /tasks, stop the app, and check whether the request finishes within the shutdown window. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7543693205494513664/) |
+| 20 · Dec 30, 2026 | Timeouts by layer | Compare two HTTP client read timeouts against a delayed downstream response. | [Published post and learner notes](https://www.linkedin.com/feed/update/urn:li:activity:7543858423982080000/) |
 
 The series follows a daily cadence. Each entry can link to its published post and any related practice commit.
